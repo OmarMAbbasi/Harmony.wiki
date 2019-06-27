@@ -4,6 +4,6 @@
 
 * MVP List(NYI)
 * [Schema](https://github.com/OmarMAbbasi/Harmony/wiki/Schema)
-* Sample State
+* [Schema](https://github.com/OmarMAbbasi/Harmony/wiki/Sample-State)
 * Frontend Routes(NYI)
 * Backend Routes(NYI)
