@@ -126,7 +126,7 @@
 |-------------	|-----------	|-----------------------	|---------------------------		|
 | id          	| integer   	| not null, primary key 	|                           		|
 | channel_id  	| integer   	| not null              	| channel where chat exists. Foreign Key|
-| message_ids 	| integer   	| not null, unique      	| all messages in chat. Foreign Key    	|
+| member_ids 	| integer   	| not null, unique      	| all members subscribed to chat. Foreign Key    	|
 | created_at  	| datetime  	| not null              	|                           		|
 | updated_at  	| datetime  	| not null              	|                           		|
 </details>
