@@ -1,6 +1,3 @@
-[Users](#users)
-
-
 <details closed>
 <summary><a name="users"></a> <strong>Users</strong> </summary>
 
