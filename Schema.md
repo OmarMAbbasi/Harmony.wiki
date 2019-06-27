@@ -7,7 +7,7 @@
 | username        	| string    	| not null, indexed         	| Not Unique. Combined with unique randomized digits to differentiate. Cannot contain @, #, : , `, ", '   Cannot be everyone or here 	|
 | digits          	| string    	| not null, indexed         	| Combination of username and digits is unique. Assigned randomly                                                                    	|
 | email           	| string    	| not null, indexed, unique 	|                                                                                                                                    	|
-| password_digest 	| string    	| not null, indexed, unique 	|                                                                                                                                    	|                                          	|
+| password_digest 	| string    	| not null, indexed 	|                                                                                                                                    	|                                          	|
 | created_at      	| datetime  	| not null                  	|                                                                                                                                    	|
 | updated_at      	| datetime  	| not null                  	|                                                                                                                                    	|
 </details>
