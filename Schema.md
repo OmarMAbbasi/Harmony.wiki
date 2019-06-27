@@ -34,9 +34,8 @@
 | column name       	| data type 	| details               	| notes                                                                      	|
 |-------------------	|-----------	|-----------------------	|----------------------------------------------------------------------------	|
 | id                	| integer   	| not null, primary key 	|                                                                            	|
-| type              	| string    	| not null              	| Must be: guild-voice, guild-text, DM, Group-DM                             	|
-| category          	| string    	|                       	| used to contain channels in categories within servers (null ==> top level) 	|
-| guild_id          	| integer   	| indexed               	| null if DM. Foreign Key                                                    	|
+| type              	| string    	| not null              	| Must be: guild-voice, guild-text, DM, Group-DM, category                             	|
+| owner_id          	| integer   	| indexed               	| Foreign Key. Case switch will determine behavior based off Type                                                    	|
 | position          	| integer   	| not null, unique      	| used to sort channels within categories, servers, & DM list                	|
 | name              	| string    	|                       	| Set on Channel creation. Handled differently depending on type.                                    	|
 | created_at        	| datetime  	| not null              	|                                                                            	|
@@ -104,17 +103,6 @@
 
 
 </details>
-
-<details closed>
-<summary> <strong>Server</strong> </summary>
-
-| column name 	| data type 	| details               	| notes               	|
-|-------------	|-----------	|-----------------------	|---------------------	|
-| id          	| integer   	| not null, primary key 	|                     	|
-| guild_id    	| integer   	| not null, unique      	| id of guild creator 	|
-| channel_ids 	| integeer  	| not null, unique      	| channels in guild   	|
-| created_at  	| datetime  	| not null              	|                     	|
-| updated_at  	| datetime  	| not null              	|                     	|
 
 </details>
 
