@@ -41,7 +41,7 @@
 </details>
 
 <details closed>
-<summary> <strong>Channel</strong> </summary>
+<summary> <strong>Channels</strong> </summary>
 
 | column name       	| data type 	| details               	| notes                                                                      	|
 |-------------------	|-----------	|-----------------------	|----------------------------------------------------------------------------	|
@@ -80,7 +80,7 @@
 </details>
 
 <details closed>
-<summary> <strong>Guild</strong> </summary>
+<summary> <strong>Guilds</strong> </summary>
 
 | column name 	| data type 	| details               	| notes               	|
 |-------------	|-----------	|-----------------------	|---------------------	|
@@ -114,6 +114,19 @@
 | id          	| integer   	| not null, primary key 	|                     	|
 | guild_id    	| integer   	| not null, unique      	| id of guild creator 	|
 | channel_ids 	| integeer  	| not null, unique      	| channels in guild   	|
+| created_at  	| datetime  	| not null              	|                     	|
+| updated_at  	| datetime  	| not null              	|                     	|
+
+</details>
+
+<details closed>
+<summary> <strong>Messages</strong> </summary>
+
+| column name 	| data type 	| details               	| notes               	|
+|-------------	|-----------	|-----------------------	|---------------------	|
+| id          	| integer   	| not null, primary key 	|                     	|
+| body        	| string    	| not null              	|                     	|
+| author_id   	| integer   	| not null, unique      	| id of guild creator 	|
 | created_at  	| datetime  	| not null              	|                     	|
 | updated_at  	| datetime  	| not null              	|                     	|
 
