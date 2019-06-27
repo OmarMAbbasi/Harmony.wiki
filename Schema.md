@@ -32,7 +32,7 @@
 | column name 	| data type 	| details               	| notes                  		|
 |-------------	|-----------	|-----------------------	|------------------------		|
 | id          	| integer   	| not null, primary key 	|                        		|
-| user_id     	| integer   	| not null              	| owner of friend's list. Foreign Key 	|
+| user_id     	| integer   	| not null              	| owner of sidebar. Foreign Key 	|
 | guild_ids  	| integer   	|                       	| Foreign Key                       	|
 | created_at  	| datetime  	| not null              	|   		                     	|
 | updated_at  	| datetime  	| not null              	|                        	
@@ -56,7 +56,7 @@
 </details>
 
 <details>
-<description><strong>Chat</strong></description>
+<summary><strong>Chat</strong></summary>
 
 | column name 	| data type 	| details               	| notes                     	|
 |-------------	|-----------	|-----------------------	|---------------------------		|
@@ -69,7 +69,7 @@
 </details>
 
 <details>
-<description><strong>Subscribers</strong><description>
+<summary><strong>Subscribers</strong></summary>
 | column name 	| data type 	| details               	| notes                     	|
 |-------------	|-----------	|-----------------------	|---------------------------		|
 | id          	| integer   	| not null, primary key 	|                           		|
@@ -81,3 +81,40 @@
 
 <details open>
 <summary> <strong>Guild</strong> </summary>
+
+| column name 	| data type 	| details               	| notes               	|
+|-------------	|-----------	|-----------------------	|---------------------	|
+| id          	| integer   	| not null, primary key 	|                     	|
+| name        	| string    	| not null, indexed     	|                     	|
+| owner_id    	| integer   	| not null, unique      	| id of guild creator 	|
+| created_at  	| datetime  	| not null              	|                     	|
+| updated_at  	| datetime  	| not null              	|                     	|
+
+</details>
+
+<details open>
+<summary> <strong>Members</strong> </summary>
+
+| column name 	| data type 	| details               	| notes               	|
+|-------------	|-----------	|-----------------------	|---------------------	|
+| id          	| integer   	| not null, primary key 	|                     	|
+| guild_id    	| integer   	| not null, unique      	| id of guild creator 	|
+| member_ids  	| integeer  	| not null, unique      	| members of guild    	|
+| created_at  	| datetime  	| not null              	|                     	|
+| updated_at  	| datetime  	| not null              	|                     	|
+
+
+</details>
+
+<details open>
+<summary> <strong>Server</strong> </summary>
+
+| column name 	| data type 	| details               	| notes               	|
+|-------------	|-----------	|-----------------------	|---------------------	|
+| id          	| integer   	| not null, primary key 	|                     	|
+| guild_id    	| integer   	| not null, unique      	| id of guild creator 	|
+| channel_ids 	| integeer  	| not null, unique      	| channels in guild   	|
+| created_at  	| datetime  	| not null              	|                     	|
+| updated_at  	| datetime  	| not null              	|                     	|
+
+</details>
