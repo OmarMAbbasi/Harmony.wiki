@@ -1,4 +1,5 @@
-## User
+<details open>
+<summary> <strong>User</strong> </summary>
 
 | column name     	| data type 	| details                   	| notes                                                                                                                              	|
 |-----------------	|-----------	|---------------------------	|------------------------------------------------------------------------------------------------------------------------------------	|
@@ -11,3 +12,5 @@
 | sidebar_id      	| ingeger   	| not null, unique          	| Joins Table used to manage user's subscribed servers as well as populate their sidebar                                             	|
 | created_at      	| datetime  	| not null                  	|                                                                                                                                    	|
 | updated_at      	| datetime  	| not null                  	|                                                                                                                                    	|
+
+</details>
