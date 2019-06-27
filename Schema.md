@@ -50,7 +50,7 @@
 | category          	| string    	|                       	| used to contain channels in categories within servers (null ==> top level) 	|
 | guild_id          	| integer   	| indexed               	| null if DM. Foreign Key                                                    	|
 | position          	| integer   	| not null, unique      	| used to sort channels within categories, servers, & DM list                	|
-| name              	| string    	|                       	| Set on Channel creation. null if DM                                        	|
+| name              	| string    	|                       	| Set on Channel creation. Handled differently depending on type.                                    	|
 | created_at        	| datetime  	| not null              	|                                                                            	|
 | updated_at        	| datetime  	| not null              	|                                                                            	|
 </details>
