@@ -121,6 +121,7 @@
 
 <details closed>
 <summary><strong>Subscribers</strong></summary>
+
 | column name 	| data type 	| details               	| notes                     	|
 |-------------	|-----------	|-----------------------	|---------------------------		|
 | id          	| integer   	| not null, primary key 	|                           		|
