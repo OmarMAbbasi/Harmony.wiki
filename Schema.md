@@ -58,6 +58,23 @@
 
 </details>
 
+<details closed>
+<summary> <strong>Links</strong> </summary>
+
+| column name 	| data type 	| details               	| notes               	|
+|-------------	|-----------	|-----------------------	|---------------------	|
+| id          	| integer   	| not null, primary key 	|                     	|
+| url code      | string    	| not null, unique              |                     	|
+| server_id   	| integer   	| not null, unique      	| id of server creator 	|
+| message_id   	| integer   	| not null      	        | 	|
+| uses   	| integer   	| unique      	                | remaining uses 	|
+| expiration   	| integer   	| not null      	        | 	|
+| created_at  	| datetime  	| not null              	|                     	|
+| updated_at  	| datetime  	| not null              	|                     	|
+
+</details>
+
+
 <h2>Joins Tables</h2>
 
 <details closed>
