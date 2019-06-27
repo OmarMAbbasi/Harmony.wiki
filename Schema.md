@@ -36,8 +36,8 @@
 | id                	| integer   	| not null, primary key 	|                                                                            	|
 | type              	| string    	| not null              	| Must be: guild-voice, guild-text, DM, Group-DM, category                             	|
 | owner_id          	| integer   	| indexed               	| Foreign Key. Case switch will determine behavior based off Type                                                    	|
-| position          	| integer   	| not null, unique      	| used to sort channels within categories, servers, & DM list                	|
 | name              	| string    	|                       	| Set on Channel creation. Handled differently depending on type.                                    	|
+| position          	| integer   	| not null, unique      	| used to sort channels within categories, servers, & DM list                	|
 | created_at        	| datetime  	| not null              	|                                                                            	|
 | updated_at        	| datetime  	| not null              	|                                                                            	|
 </details>
