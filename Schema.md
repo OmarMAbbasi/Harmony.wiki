@@ -1,5 +1,8 @@
-<details open>
-<summary> <strong>User</strong> </summary>
+[Users](users)
+
+
+<details closed>
+<summary><a name="user"></a> <strong>User</strong> </summary>
 
 | column name     	| data type 	| details                   	| notes                                                                                                                              	|
 |-----------------	|-----------	|---------------------------	|------------------------------------------------------------------------------------------------------------------------------------	|
@@ -12,7 +15,7 @@
 | updated_at      	| datetime  	| not null                  	|                                                                                                                                    	|
 </details>
 
-<details open>
+<details closed>
 <summary> <strong>Friends List</strong> </summary>
 
 | column name 	| data type 	| details               	| notes                  		|
@@ -26,7 +29,7 @@
 
 </details>
 
-<details open>
+<details closed>
 <summary> <strong>Sidebar</strong> </summary>
 
 | column name 	| data type 	| details               	| notes                  		|
@@ -40,7 +43,7 @@
 
 </details>
 
-<details open>
+<details closed>
 <summary> <strong>Channel</strong> </summary>
 
 | column name       	| data type 	| details               	| notes                                                                      	|
@@ -55,7 +58,7 @@
 | updated_at        	| datetime  	| not null              	|                                                                            	|
 </details>
 
-<details>
+<details closed>
 <summary><strong>Chat</strong></summary>
 
 | column name 	| data type 	| details               	| notes                     	|
@@ -68,7 +71,7 @@
 
 </details>
 
-<details>
+<details closed>
 <summary><strong>Subscribers</strong></summary>
 | column name 	| data type 	| details               	| notes                     	|
 |-------------	|-----------	|-----------------------	|---------------------------		|
@@ -79,7 +82,7 @@
 | updated_at  	| datetime  	| not null              	|                           		|
 </details>
 
-<details open>
+<details closed>
 <summary> <strong>Guild</strong> </summary>
 
 | column name 	| data type 	| details               	| notes               	|
@@ -92,7 +95,7 @@
 
 </details>
 
-<details open>
+<details closed>
 <summary> <strong>Members</strong> </summary>
 
 | column name 	| data type 	| details               	| notes               	|
@@ -106,7 +109,7 @@
 
 </details>
 
-<details open>
+<details closed>
 <summary> <strong>Server</strong> </summary>
 
 | column name 	| data type 	| details               	| notes               	|
