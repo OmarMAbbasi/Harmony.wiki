@@ -1,4 +1,4 @@
-[Users](users)
+[Users](user)
 
 
 <details closed>
