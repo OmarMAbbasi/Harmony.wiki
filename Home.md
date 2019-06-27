@@ -3,7 +3,7 @@
 ## Harmony Live! (NYI)
 
 * MVP List(NYI)
-* Schema
+* [Schema](https://github.com/OmarMAbbasi/Harmony/wiki/Schema)
 * Sample State
 * Frontend Routes(NYI)
 * Backend Routes(NYI)
