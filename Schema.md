@@ -7,10 +7,77 @@
 | username        	| string    	| not null, indexed         	| Not Unique. Combined with unique randomized digits to differentiate. Cannot contain @, #, : , `, ", '   Cannot be everyone or here 	|
 | digits          	| string    	| not null, indexed         	| Combination of username and digits is unique. Assigned randomly                                                                    	|
 | email           	| string    	| not null, indexed, unique 	|                                                                                                                                    	|
-| password_digest 	| string    	| not null, indexed, unique 	|                                                                                                                                    	|
-| friends_list_id 	| integer   	| not null, unique          	| Joins Table connecting Users to eachother to manage friends                                                                        	|
-| sidebar_id      	| ingeger   	| not null, unique          	| Joins Table used to manage user's subscribed servers as well as populate their sidebar                                             	|
+| password_digest 	| string    	| not null, indexed, unique 	|                                                                                                                                    	|                                          	|
 | created_at      	| datetime  	| not null                  	|                                                                                                                                    	|
 | updated_at      	| datetime  	| not null                  	|                                                                                                                                    	|
+</details>
+
+<details open>
+<summary> <strong>Friends List</strong> </summary>
+
+| column name 	| data type 	| details               	| notes                  		|
+|-------------	|-----------	|-----------------------	|------------------------		|
+| id          	| integer   	| not null, primary key 	|                        		|
+| user_id     	| integer   	| not null              	| owner of friend's list Foreign Key	|
+| friend_ids  	| integer   	|                       	| Foreign Key                       	|
+| created_at  	| datetime  	| not null              	|                        		|
+| updated_at  	| datetime  	| not null              	|                        	
+
 
 </details>
+
+<details open>
+<summary> <strong>Sidebar</strong> </summary>
+
+| column name 	| data type 	| details               	| notes                  		|
+|-------------	|-----------	|-----------------------	|------------------------		|
+| id          	| integer   	| not null, primary key 	|                        		|
+| user_id     	| integer   	| not null              	| owner of friend's list. Foreign Key 	|
+| guild_ids  	| integer   	|                       	| Foreign Key                       	|
+| created_at  	| datetime  	| not null              	|   		                     	|
+| updated_at  	| datetime  	| not null              	|                        	
+
+
+</details>
+
+<details open>
+<summary> <strong>Channel</strong> </summary>
+
+| column name       	| data type 	| details               	| notes                                                                      	|
+|-------------------	|-----------	|-----------------------	|----------------------------------------------------------------------------	|
+| id                	| integer   	| not null, primary key 	|                                                                            	|
+| type              	| string    	| not null              	| Must be: guild-voice, guild-text, DM, Group-DM                             	|
+| category          	| string    	|                       	| used to contain channels in categories within servers (null ==> top level) 	|
+| guild_id          	| integer   	| indexed               	| null if DM. Foreign Key                                                    	|
+| position          	| integer   	| not null, unique      	| used to sort channels within categories, servers, & DM list                	|
+| name              	| string    	|                       	| Set on Channel creation. null if DM                                        	|
+| created_at        	| datetime  	| not null              	|                                                                            	|
+| updated_at        	| datetime  	| not null              	|                                                                            	|
+</details>
+
+<details>
+<description><strong>Chat</strong></description>
+
+| column name 	| data type 	| details               	| notes                     	|
+|-------------	|-----------	|-----------------------	|---------------------------		|
+| id          	| integer   	| not null, primary key 	|                           		|
+| channel_id  	| integer   	| not null              	| channel where chat exists Foreign Key	|
+| message_ids 	| integer   	| not null, unique      	| all messages in chat. Foreign Key     |
+| created_at  	| datetime  	| not null              	|                           		|
+| updated_at  	| datetime  	| not null              	|                           		|
+
+</details>
+
+<details>
+<description><strong>Subscribers</strong><description>
+| column name 	| data type 	| details               	| notes                     	|
+|-------------	|-----------	|-----------------------	|---------------------------		|
+| id          	| integer   	| not null, primary key 	|                           		|
+| channel_id  	| integer   	| not null              	| channel where chat exists. Foreign Key|
+| message_ids 	| integer   	| not null, unique      	| all messages in chat. Foreign Key    	|
+| created_at  	| datetime  	| not null              	|                           		|
+| updated_at  	| datetime  	| not null              	|                           		|
+</details>
+
+<details open>
+<summary> <strong>Guild</strong> </summary>
