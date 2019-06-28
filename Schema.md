@@ -6,7 +6,7 @@
 | column name     	| data type 	| details                   	| notes                                                                                                                              	|
 |-----------------	|-----------	|---------------------------	|------------------------------------------------------------------------------------------------------------------------------------	|
 | id              	| integer   	| not null, primary key     	|                                                                                                                                    	|
-| username        	| string    	| not null, indexed         	| Not Unique. Combined with unique randomized digits to differentiate. Cannot contain @, #, : , `, ", '   Cannot be everyone or here 	|
+| username        	| string    	| not null, indexed         	| Not Unique. Combined with unique randomized digits to differentiate. Cannot contain @, #, : , `, ", '   Cannot be everyone or here. Case sensitive 	|
 | digits          	| string    	| not null, indexed         	| Combination of username and digits is unique. Assigned randomly                                                                    	|
 | email           	| string    	| not null, indexed, unique 	|                                                                                                                                    	|
 | password_digest 	| string    	| not null, indexed 	|                                                                                                                                    	|                                          	|
