@@ -65,7 +65,7 @@
 |-------------	|-----------	|-----------------------	|---------------------	|
 | id          	| integer   	| not null, primary key 	|                     	|
 | url code      | string    	| not null, unique              |                     	|
-| server_id   	| integer   	| not null, unique      	| id of server  	|
+| guild_id   	| integer   	| not null, unique      	| id of server  	|
 | uses   	| integer   	| not null                      | remaining uses 	|
 | expiration   	| integer   	| not null      	        | 	                |
 | created_at  	| datetime  	| not null              	|                     	|
