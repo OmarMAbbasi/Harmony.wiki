@@ -59,7 +59,7 @@
 </details>
 
 <details closed>
-<summary> <strong>Links</strong> </summary>
+<summary> <strong>Invite Links</strong> </summary>
 
 | column name 	| data type 	| details               	| notes               	|
 |-------------	|-----------	|-----------------------	|---------------------	|
