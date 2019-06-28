@@ -65,10 +65,9 @@
 |-------------	|-----------	|-----------------------	|---------------------	|
 | id          	| integer   	| not null, primary key 	|                     	|
 | url code      | string    	| not null, unique              |                     	|
-| server_id   	| integer   	| not null, unique      	| id of server creator 	|
-| message_id   	| integer   	| not null      	        | 	|
-| uses   	| integer   	| unique      	                | remaining uses 	|
-| expiration   	| integer   	| not null      	        | 	|
+| server_id   	| integer   	| not null, unique      	| id of server  	|
+| uses   	| integer   	| not null                      | remaining uses 	|
+| expiration   	| integer   	| not null      	        | 	                |
 | created_at  	| datetime  	| not null              	|                     	|
 | updated_at  	| datetime  	| not null              	|                     	|
 
