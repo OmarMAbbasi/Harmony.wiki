@@ -175,7 +175,18 @@
             member_ids: [3243, 1332, 2615. 1254, 3316]
         }
     }
+    inviteLinks: {
+         6: {
+            id: 6,
+            guild_id: 5,
+            uses: 0,
+            expirationDate: Friday, June 5th, 2019. 12:00:00AM.
+            email: "icarus@gmail.com"
+         },
+    }
 
+
+   
 
   session: { currentUserId: 6 }
 
