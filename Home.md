@@ -6,4 +6,4 @@
 * [Schema](https://github.com/OmarMAbbasi/Harmony/wiki/Schema)
 * [Sample State](https://github.com/OmarMAbbasi/Harmony/wiki/Sample-State)
 * [Frontend Routes](https://github.com/OmarMAbbasi/Harmony/wiki/Frontend-Routes)
-* [https://github.com/OmarMAbbasi/Harmony/wiki/Backend-Routes](Backend Routes)
+* [Backend Routes](https://github.com/OmarMAbbasi/Harmony/wiki/Backend-Routes)
