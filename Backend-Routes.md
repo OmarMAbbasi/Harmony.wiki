@@ -2,25 +2,25 @@
 
 * 'GET /' - StaticPagesController
 
-##API 
+## API 
 
-###Users
+### Users
 * 'GET api/users/' - Index of all users.
 * 'GET api/users/:userID' - Single User
 * 'POST api/users/' - Creates a new User for Registration
 
-###Session
+### Session
 * 'GET api/session - Login
 * 'DELETE api/session - Logout
 
-###Guilds
+### Guilds
 * 'GET: api/guilds/' - Index of guilds.
 * 'GET: api/guild/:guildID' - Single Guild
 * 'POST: api/guilds/' - Creates a new Guild
 * 'UPDATE: api/guilds/:guildID' - Updates guild info.
 * 'DELETE: 'api/guilds/' - Delete guild from discord active server directory.
 
-###Channels
+### Channels
 
 * 'GET: api/channels/' - Index of Channels.
 * 'GET: api/channels/:channelID' - Single Channel
@@ -28,7 +28,7 @@
 * 'UPDATE: api/channels/:channelID' - Updates user info.
 * 'DELETE: 'api/channels/channelID' - Delete guild from discord servers.
 
-##Messages
+## Messages
 * 'GET:     api/messages/' "Index of all  messages"
 * 'GET:     api/messages/:messageID' "Index of all  messages"
 * 'POST:    api/channels/' - Creates a new channel.
