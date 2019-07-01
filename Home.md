@@ -2,7 +2,7 @@
 
 ## Harmony Live! (NYI)
 
-* MVP List(NYI)
+* [MVP List](https://github.com/OmarMAbbasi/Harmony/wiki/MVP-List)
 * [Schema](https://github.com/OmarMAbbasi/Harmony/wiki/Schema)
 * [Sample State](https://github.com/OmarMAbbasi/Harmony/wiki/Sample-State)
 * [Frontend Routes](https://github.com/OmarMAbbasi/Harmony/wiki/Frontend-Routes)
