@@ -29,9 +29,6 @@
         email: "Zalindae@gmail.com",
       },
     },
-
-
-
     guilds: {
     2: {
         id: 2,
@@ -45,8 +42,6 @@
     }
 
     },
-
-
     channels: {
         7: {
             id: 7,
@@ -84,7 +79,6 @@
             position:  2,
         },
     },
-
     messages: {
         82: {
             id: 82,
@@ -112,69 +106,6 @@
             author_id: 22
         }
     },
-
-    friendsList: {
-        userId: 6,
-        friendIds: [8,18]
-    },
-
-    sidebar: {
-        userId:6,
-        guildIds: [2,5]
-    }
-
-    members: {
-        2: {
-            guildId: 2,
-            member_ids: [6,12,68,193,8493,391]
-        }
-        5: {
-            guildId: 5,
-            member_ids: [25, 6, 13, 5420]
-        }
-
-    }
-
-    chat: {
-        5: {
-            id: 53
-            channelId: 5,
-            message_ids: [34, 12, 65. 124, 331]
-        }
-
-        4: {
-            id: 31
-            channelId: 4,
-            message_ids: [3, 2, 55. 1384, 2341]
-        }
-
-        93: {
-            id: 312
-            channelId: 93,
-            message_ids: [3243, 1332, 2615. 1254, 3316]
-        }
-    }
-
-
-    subscribers: {
-        5: {
-            id: 33
-            channelId: 5,
-            member_ids: [34, 12, 65. 124, 331]
-        }
-
-        4: {
-            id: 318
-            channelId: 4,
-            member_ids: [3, 2, 55. 1384, 2341]
-        }
-
-        93: {
-            id: 2219
-            channelId: 93,
-            member_ids: [3243, 1332, 2615. 1254, 3316]
-        }
-    }
     inviteLinks: {
          6: {
             id: 6,
