@@ -1,57 +1,48 @@
 # Frontend Routes
 
+-    `Root`
+     -    `App`
+          -    `Main`
 
-* Root
-    * App
-         * Main
-
-Harmony does not have a nav bar or a footer. It utilizes a single large container to hold the entire interface. 
+Harmony does not have a nav bar or a footer. It utilizes a single large container to hold the entire interface.
 
 The main app will be broken down into four smaller components that will manage the overall state of the page.
 
-
 Three of these four will be sit adjacent to each-other on the screen horizontally and will never unmount. Depending on the #/:url each component will utilize conditional logic to render one of two different presentational components.
 
+-    Auth: Will mount Sidebar, Channels, and View on successful
+     -    `/login/` Login
+     -    `/register/` Register
 
-* **Auth**: Will mount Sidebar, Channels, and View on successful 
-     * Login '/login/'
-     * Register '/register/'
+*    Sidebar: Index of all "Guilds" you are a member of. Top button will mount
+     "Home" and associated containers. Otherwise will mount up appropriate Guild and associated containers.
+     Always Active.
 
+     -    `/home/`
+          -    Home
+          -    Mounts and renders "FriendList" in "ViewContainer" as well as "DMList"
+               in the " ChannelsContainer".
+     -    `/guild/:guildID/`
+          -    Guild
+          -    Renders "channelIndex" in "ChannelsContainer" associated with the guildID and the text "Chat" associated with the topmost public "ChannelItem" inside the "ViewContainer"
+     -    `/:inviteID/`
+          -    Routes to guildID associated with the link object if invite is valid, otherwise will render an error page.
 
-* **Sidebar**: Index of all "Guilds" you are a member of. Top button will mount 
-            "Home" and associated containers. 
-            Otherwise will mount up appropriate Guild and associated containers.
-            Always Active. 
-    * Home 
-        * '/home/'   
-            * Mounts and renders "FriendList" in "ViewContainer" as well as "DMList" 
-            in the " ChannelsContainer".
-    * Guild 
-        * '/:guildID/' 
-            * Renders "channelIndex" in "ChannelsContainer" 
-            associated with the guildID and the
-            text "Chat" associated with the topmost public "ChannelItem"
-            inside the "ViewContainer"
-        * '/:inviteID/'
-            *Routes to guildID associated with the link object if invite is valid,
-            otherwise will render an error page.
+*    Channels: Routes to either DMList or ChannelIndex.
 
-* **Channels**: Routes to either DMList or ChannelIndex. 
-    * DMList 
-        * '/home/:chatID
-        * Renders "DMList". Will always be active as long as '/home/' in the URL.
-    * ChannelIndex 
-        * '/:guildID/:chatID' 
-        * Renders. "ChannelIndex associated with the "guildID" as well as the 
-        "Chat" associated with the channel. Defaults to topmost public ChannelItem.
+     -    `/home/:chatID`
+          -    DMList
+          -    Renders "DMList". Will always be active as long as `/home/` in the URL.
+     -    `/guild/:guildID/:chatID`
+          -    ChannelIndex
+          -    Renders. "ChannelIndex associated with the "guildID" as well as the
+               "Chat" associated with the channel. Defaults to topmost public ChannelItem.
 
-* **View** ##Routes to either FriendList or Chat
-    * FriendList
-        * functional component called from View that will render all FriendListItems
-        associated with the current user
-    * Chat
-        * A functional component called by View that will render all Messages
-        associated with the chat. Each message will be stored inside its own 
-        component. 
-
- 
+*    View: Routes to either FriendList or Chat
+     -    FriendList
+          -    functional component called from View that will render all FriendListItems
+               associated with the current user
+     -    Chat
+          -    A functional component called by View that will render all Messages
+               associated with the chat. Each message will be stored inside its own
+               component.
