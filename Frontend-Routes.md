@@ -38,11 +38,11 @@ Three of these four will be sit adjacent to each-other on the screen horizontall
           -    Renders. "ChannelIndex associated with the "guildID" as well as the
                "Chat" associated with the channel. Defaults to topmost public ChannelItem.
 
-*    View: Routes to either FriendList or Chat
-     -    FriendList
+*    View: Routes to either FriendList or Chat Mount
+     -    `FriendList`
           -    functional component called from View that will render all FriendListItems
                associated with the current user
-     -    Chat
+     -    `Chat`
           -    A functional component called by View that will render all Messages
                associated with the chat. Each message will be stored inside its own
                component.
