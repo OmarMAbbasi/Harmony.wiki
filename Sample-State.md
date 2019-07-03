@@ -2,7 +2,7 @@
 
 {
   entities: {
-      
+
     users: {
       6: {
         id: 6,
@@ -30,7 +30,7 @@
       },
     },
 
-   
+
 
     guilds: {
     2: {
@@ -41,11 +41,11 @@
 
     5: {
         id: 5,
-        name: "Just Pump" 
+        name: "Just Pump"
     }
 
     },
-    
+
 
     channels: {
         7: {
@@ -130,7 +130,7 @@
         }
         5: {
             guildId: 5,
-            member_ids: [25, 6, 13, 5420] 
+            member_ids: [25, 6, 13, 5420]
         }
 
     }
@@ -155,7 +155,7 @@
         }
     }
 
-    
+
     subscribers: {
         5: {
             id: 33
@@ -186,9 +186,13 @@
     }
 
 
-   
+
 
   session: { currentUserId: 6 }
 
+  ui: {}
+  errors:{}
+
 
 }
+```
