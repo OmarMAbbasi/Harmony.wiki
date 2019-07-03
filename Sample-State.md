@@ -33,7 +33,7 @@
     2: {
         id: 2,
         name: "Avalance",
-        owner_id: 1
+        ownerId: 1
     },
 
     5: {
@@ -46,35 +46,35 @@
         7: {
             id: 7,
             type: "guildText" ,
-            owner_id: 44,
+            ownerId: 44,
             name: "Mythic+ 1",
             position: 1,
         },
         58: {
             id: 58,
             type: "directMessage",
-            owner_id: 6,
+            ownerId: 6,
             name: "Jellybean",
             position:  3,
         },
         66: {
             id: 66,
             type: "groupChat",
-            owner_id: 10,
+            ownerId: 10,
             name: "Centra, Zalindae",
             position: 5,
         },
         82: {
             id: 82,
             type: "guildVoice",
-            owner_id: 2,
+            ownerId: 2,
             name: "Raid",
             position: 1,
         },
         44: {
             id: 44,
             type: "category",
-            owner_id: 2,
+            ownerId: 2,
             name: "Dungeons",
             position:  2,
         },
@@ -83,33 +83,33 @@
         82: {
             id: 82,
             body: "Want some pizza?",
-            author_id: 9
+            authorId: 9
         },
         15: {
             id:  15,
             body: "sure",
-            author_id: 6
+            authorId: 6
         },
         31: {
             id:  31,
             body: "You comin to raid tonight?",
-            author_id: 18
+            authorId: 18
         },
         49: {
             id:  49,
             body: "probably not. Too much work to do",
-            author_id: 6
+            authorId: 6
         },
         19: {
             id:  19,
             body: "How're your classes goin?"
-            author_id: 22
+            authorId: 22
         }
     },
     inviteLinks: {
          6: {
             id: 6,
-            guild_id: 5,
+            guildId: 5,
             uses: 0,
             expirationDate: Friday, June 5th, 2019. 12:00:00AM.
             email: "icarus@gmail.com"
