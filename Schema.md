@@ -123,29 +123,3 @@
 -    index on `[user_id, guild_id] : unique:true`
 
 </details>
-
-<details open>
-<summary><strong>Chat(Needs Work)</strong></summary>
-
-| column name  | data type | details                       | notes                                 |
-| ------------ | --------- | ----------------------------- | ------------------------------------- |
-| `id`         | integer   | not null, primary key         |                                       |
-| `channel_id` | integer   | not null, foreign key         | channel where chat exists Foreign Key |
-| `message_id` | integer   | not null, unique, foreign key | all messages in chat. Foreign Key     |
-| `created_at` | datetime  | not null                      |                                       |
-| `updated_at` | datetime  | not null                      |                                       |
-
-</details>
-
-<details open>
-<summary><strong>ChannelSubscribers(Needs Work)</strong></summary>
-
-| column name  | data type | details               | notes                                       |
-| ------------ | --------- | --------------------- | ------------------------------------------- |
-| `id`         | integer   | not null, primary key |                                             |
-| `channel_id` | integer   | not null, foreign key | Channel where chat exists. Foreign Key      |
-| `member_ids` | integer   | not null, foreign key | all members subscribed to chat. Foreign Key |
-| `created_at` | datetime  | not null              |                                             |
-| `updated_at` | datetime  | not null              |                                             |
-
-</details>
