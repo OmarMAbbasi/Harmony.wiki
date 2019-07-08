@@ -1,6 +1,6 @@
 # Welcome to the Harmony wiki!
 
-## Harmony Live! (NYI)
+## [Harmony Live!](http://harmony-gg.herokuapp.com)
 
 * [MVP List](https://github.com/OmarMAbbasi/Harmony/wiki/MVP-List)
 * [Schema](https://github.com/OmarMAbbasi/Harmony/wiki/Schema)
