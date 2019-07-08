@@ -126,6 +126,7 @@
 
 </details>
 
+<details open>
 <summary> <strong>ChannelSubscriptions</strong> </summary>
 
 | column name  | data type | details               | notes                         |
