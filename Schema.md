@@ -112,7 +112,7 @@
 </details>
 
 <details open>
-<summary> <strong>ServerMembership</strong> </summary>
+<summary> <strong>GuildMemberships</strong> </summary>
 
 | column name  | data type | details               | notes                         |
 | ------------ | --------- | --------------------- | ----------------------------- |
