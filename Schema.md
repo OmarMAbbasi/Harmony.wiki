@@ -125,3 +125,17 @@
 - index on `[user_id, guild_id] : unique:true`
 
 </details>
+
+<summary> <strong>ChannelSubscriptions</strong> </summary>
+
+| column name  | data type | details               | notes                         |
+| ------------ | --------- | --------------------- | ----------------------------- |
+| `id`         | integer   | not null, primary key |                               |
+| `user_id`    | integer   | not null, foreign key | owner of sidebar. Foreign Key |
+| `channel_id`   | integer   | not null, foreign key | Foreign Key                   |
+| `created_at` | datetime  | not null              |                               |
+| `updated_at` | datetime  | not null              |
+
+- index on `[user_id, channel_id] : unique:true`
+
+</details>
