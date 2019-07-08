@@ -45,7 +45,7 @@
 | column name  | data type | details               | notes                                                                                    |
 | ------------ | --------- | --------------------- | ---------------------------------------------------------------------------------------- |
 | `id`         | integer   | not null, primary key |                                                                                          |
-| `name`       | string    |                       | Set on Channel creation. Handled differently depending on type.                          |
+| `name`       | string    |                       | Set on Channel creation. Handled differently depending on is_home? of guild_id.                          |
 | `guild_id`   | integer   | foreign key           |                                                                                          |
 | `position`   | integer   | default: null         | temporarily null during dev. Used to sort channels within categories, servers, & DM list |
 | `created_at` | datetime  | not null              |                                                                                          |
