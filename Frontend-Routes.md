@@ -30,10 +30,10 @@ Three of these four will be sit adjacent to each-other on the screen horizontall
 
 *    Channels: Routes to either DMList or ChannelIndex.
 
-     -    `/home/:chatId`
+     -    `/home/:chatIChannelId`
           -    DMList
           -    Renders "DMList". Will always be active as long as `/home/` in the URL.
-     -    `/guild/:guildId/:chatId`
+     -    `/guild/:guildId/:chatIChannelId`
           -    ChannelIndex
           -    Renders. "ChannelIndex associated with the "guildId" as well as the
                "Chat" associated with the channel. Defaults to topmost public ChannelItem.
