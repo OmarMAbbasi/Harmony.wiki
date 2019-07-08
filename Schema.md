@@ -12,12 +12,14 @@
 | `session_token`   | string    | not_null, indexed, unique |                                                                                                                                                   |
 | `email`           | string    | not null, indexed, unique |                                                                                                                                                   |
 | `password_digest` | string    | not null, indexed         |                                                                                                                                                   |
+| `home_server_id` | integer | not_null, unique, indexed | created on user Creation and user is automatically subscribed |
 | `created_at`      | datetime  | not null                  |                                                                                                                                                   |
 | `updated_at`      | datetime  | not null                  |                                                                                                                                                   |
 
--    index on `[username,digits]: unique: true`
--    index on `email: unique: true`
--    index on `session_token: unique: true`
+- index on `[username.digits]: unique: true`
+- index on `email: unique: true`
+- index on `session_token: unique: true`
+- index on `home_server_id unique: true` references `guilds`
 
 </details>
 
@@ -33,9 +35,9 @@
 | `created_at` | datetime  | not null              |                                  |
 | `updated_at` | datetime  | not null              |                                  |
 
--    index on `name`
--    index on `owner_id`
--    `owner_id` references `users`
+- index on `name`
+- index on `owner_id`
+- `owner_id` references `users`
 
 </details>
 
@@ -45,13 +47,13 @@
 | column name  | data type | details               | notes                                                                                    |
 | ------------ | --------- | --------------------- | ---------------------------------------------------------------------------------------- |
 | `id`         | integer   | not null, primary key |                                                                                          |
-| `name`       | string    |                       | Set on Channel creation. Handled differently depending on is_home? of guild_id.                          |
+| `name`       | string    |                       | Set on Channel creation. Handled differently depending on is_home? of guild_id.          |
 | `guild_id`   | integer   | foreign key           |                                                                                          |
 | `position`   | integer   | default: null         | temporarily null during dev. Used to sort channels within categories, servers, & DM list |
 | `created_at` | datetime  | not null              |                                                                                          |
 | `updated_at` | datetime  | not null              |                                                                                          |
 
--    index on `guild_id`
+- index on `guild_id`
 
 </details>
 
@@ -67,10 +69,10 @@
 | `created_at` | datetime  | not null              |               |
 | `updated_at` | datetime  | not null              |               |
 
--    `author_id` references `users`
--    index on `author_id`
--    `channel_id` references `users`
--    index on `channel_id`
+- `author_id` references `users`
+- index on `author_id`
+- `channel_id` references `users`
+- index on `channel_id`
 
 </details>
 
@@ -87,8 +89,8 @@
 | `created_at` | datetime  | not null                  |                |
 | `updated_at` | datetime  | not null                  |                |
 
--    index on `guild_id`
--    index on `url_code: unique:true`
+- index on `guild_id`
+- index on `url_code: unique:true`
 
 </details>
 
@@ -105,7 +107,7 @@
 | `created_at` | datetime  | not null              |                                    |
 | `updated_at` | datetime  | not null              |                                    |
 
--    index on `[user_id, friend_id] : unique:true`
+- index on `[user_id, friend_id] : unique:true`
 
 </details>
 
@@ -120,6 +122,6 @@
 | `created_at` | datetime  | not null              |                               |
 | `updated_at` | datetime  | not null              |
 
--    index on `[user_id, guild_id] : unique:true`
+- index on `[user_id, guild_id] : unique:true`
 
 </details>
