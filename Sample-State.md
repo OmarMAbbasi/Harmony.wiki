@@ -2,7 +2,6 @@
 
 {
   entities: {
-
     users: {
       6: {
         id: 6,
@@ -35,12 +34,10 @@
         name: "Avalance",
         ownerId: 1
     },
-
     5: {
         id: 5,
         name: "Just Pump"
     }
-
     },
     channels: {
         7: {
@@ -115,15 +112,8 @@
             email: "icarus@gmail.com"
          },
     }
-
-
-
-
   session: { currentUserId: 6 }
-
   ui: {}
   errors:{}
-
-
 }
 ```
