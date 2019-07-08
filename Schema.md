@@ -12,7 +12,7 @@
 | `session_token`   | string    | not_null, indexed, unique |                                                                                                                                                   |
 | `email`           | string    | not null, indexed, unique |                                                                                                                                                   |
 | `password_digest` | string    | not null, indexed         |                                                                                                                                                   |
-| `is_home?` | boolean | not_null, default=> false | created on user Creation and user is automatically subscribed |
+
 | `created_at`      | datetime  | not null                  |                                                                                                                                                   |
 | `updated_at`      | datetime  | not null                  |                                                                                                                                                   |
 
